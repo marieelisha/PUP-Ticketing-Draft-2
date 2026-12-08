@@ -1,0 +1,6 @@
+{
+  "name": "TixKo",
+  "description": "Centralized PUP campus event ticketing platform with instant seat-locked boarding passes, branch-line filtering, and organizer control tower.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

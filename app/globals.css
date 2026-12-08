@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-station-ink: #0B0C0E;
+  --color-on-station-ink: #FFFFFF;
+  --color-signal-yellow: #FCCC0A;
+  --color-on-signal-yellow: #0B0C0E;
+  --color-green-line: #00933C;
+  --color-blue-line: #0039A6;
+  --color-red-line: #EE352E;
+  --color-orange-line: #FF6319;
+  --color-yellow-line: #FCCC0A;
+  --color-brown-line: #996633;
+
+  --color-success: #007A32;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D6F5E3;
+  --color-on-success-container: #003D19;
+  --color-warning: #9A5B00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFF3CC;
+  --color-on-warning-container: #3D2B00;
+
+  --color-light-primary: #0039A6;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D8E4FF;
+  --color-light-on-primary-container: #00194D;
+  --color-light-secondary: #C81E17;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFE0DE;
+  --color-light-on-secondary-container: #4D0603;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #EEF1F6;
+  --color-light-on-background: #0B0C0E;
+  --color-light-surface: #FFFFFF;
+  --color-light-on-surface: #0B0C0E;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F7FA;
+  --color-light-surface-container: #E8ECF2;
+  --color-light-surface-container-high: #DCE1EA;
+  --color-light-surface-container-highest: #CFD6E2;
+  --color-light-on-surface-variant: #44474F;
+  --color-light-outline: #6E7075;
+  --color-light-outline-variant: #C7CDD8;
+
+  --font-display: var(--font-instrument-serif), serif;
+  --font-headline: var(--font-instrument-sans), sans-serif;
+  --font-body: var(--font-instrument-sans), sans-serif;
+  --font-label: var(--font-instrument-sans), sans-serif;
+  --font-mono: var(--font-spline-mono), monospace;
+}
+
+.concourse-mesh {
+  background-color: #EEF1F6;
+  background-image:
+    radial-gradient(at 14% 12%, rgba(0, 57, 166, 0.14) 0px, transparent 48%),
+    radial-gradient(at 86% 18%, rgba(238, 53, 46, 0.11) 0px, transparent 45%),
+    radial-gradient(at 78% 82%, rgba(252, 204, 10, 0.14) 0px, transparent 48%),
+    radial-gradient(at 22% 85%, rgba(0, 147, 60, 0.10) 0px, transparent 45%);
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(11, 12, 14, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

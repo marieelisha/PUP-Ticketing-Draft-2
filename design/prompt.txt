@@ -1,0 +1,1 @@
+Make it more coherent and retain the concepts of ticket design. You can hotlink images from the html
